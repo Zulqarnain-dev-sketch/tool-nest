@@ -1,0 +1,10 @@
+# Allow all crawlers access to all content
+User-agent: *
+Allow: /
+
+# Google AdSense crawler
+User-agent: Mediapartners-Google
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.toolnest.org/sitemap.xml

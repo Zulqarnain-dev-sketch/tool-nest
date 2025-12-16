@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  PLEASE REPLACE 'https://www.toolnest.com' WITH YOUR ACTUAL WEBSITE DOMAIN.
+  This is a basic sitemap. For dynamic applications, you might need
+  to generate this file automatically.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.toolnest.org/</loc>
+    <lastmod>2025-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
